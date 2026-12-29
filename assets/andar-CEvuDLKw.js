@@ -1,0 +1,1 @@
+var e=typeof matchMedia<`u`&&matchMedia(`(pointer: coarse)`).matches;export{e as t};
