@@ -1,1 +1,0 @@
-import{Pt as e}from"./index-ClbrlHHk.js";var t={name:`rectangle-horizontal`,size:24,node:[[`rect`,{x:`2`,y:`5`,width:`20`,height:`14`,rx:`2`,key:`qneu4z`}]]};t.node;var n=e(t),r={name:`rectangle-vertical`,size:24,node:[[`rect`,{width:`14`,height:`20`,x:`5`,y:`2`,rx:`2`,key:`1uq1d7`}]]};r.node;var i=e(r);export{n,i as t};
